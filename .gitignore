@@ -1,0 +1,26 @@
+# Large VCF files
+*.vcf.gz
+*.vcf.gz.tbi
+*.vcf.gz.csi
+NA12878_*.vcf
+*.bcf
+
+# Nextflow work directory
+work/
+
+# Large data files
+data/*.vcf.gz
+data/*.tbi
+
+# Logs
+.nextflow/
+.nextflow.log*
+*.log
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
